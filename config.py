@@ -1,0 +1,1 @@
+PASSWORD_FILE = "data/passwords.json"
